@@ -68,7 +68,11 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=vivekchanne06-web&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img src="./h-recent.svg" width="100%" alt="Recently shipped"/>
+
+<img src="https://raw.githubusercontent.com/vivekchanne06-web/vivekchanne06-web/output/recent.svg" width="100%" alt="My most recently updated repositories"/>
+
+<img src="./h-snake.svg" width="100%" alt="Contribution snake"/>
 
 <img src="https://raw.githubusercontent.com/vivekchanne06-web/vivekchanne06-web/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
 
