@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Vivek Channe: full-stack, agentic AI and cloud-native developer, open to software engineering roles"/>
+<img src="./banner.svg" width="100%" alt="Vivek Channe: full-stack, agentic AI and cloud-native developer, open to software engineering roles"/>
 
 <br/>
 
@@ -10,24 +10,13 @@
 
 </div>
 
-## 👨‍💻 About Me
+<img src="./h-about.svg" width="100%" alt="About me"/>
 
-- 🎓 B.E. in Electronics & Telecommunication (2026), Smt. Kashibai Navale College of Engineering, Pune · **CGPA 8.75/10**
-- 💻 Full-stack developer working with React, Node.js and TypeScript
-- 🤖 Building AI agents and LLM features with LangChain, LangGraph and MCP
-- ☁️ Exploring system design, Kubernetes and cloud architecture
-- 🎯 **Open to full-stack / software engineering opportunities**
+<img src="./about.svg" width="100%" alt="B.E. E&amp;TC 2026, CGPA 8.75. Full-stack and AI developer, open to software engineering roles"/>
 
-## ⭐ Flagship: Craftly
+<img src="./h-craftly.svg" width="100%" alt="Craftly, flagship project"/>
 
-**Describe an app in plain English, and an AI agent builds it live in an isolated cloud sandbox.**
-
-[**Live**](https://www.craftly.work.gd/) · [**Code**](https://github.com/vivekchanne06-web/Craftly)
-
-- LangGraph + Mistral agent that reads and writes project files, with streaming responses
-- One Kubernetes pod per project with live preview, Monaco editor and terminal
-- Microservices on AWS EKS, RabbitMQ notifications, S3 persistence
-- Idle sandboxes are cleaned up automatically using Redis TTL
+<a href="https://github.com/vivekchanne06-web/Craftly"><img src="./craftly.svg" width="100%" alt="Craftly: an AI web-app builder on AWS EKS"/></a>
 
 <details>
 <summary><b>🔍 Peek under the hood (architecture)</b></summary>
@@ -48,96 +37,34 @@ flowchart LR
 
 </details>
 
-## 🚀 More Projects
+<img src="./h-projects.svg" width="100%" alt="Projects"/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>📄 ResumeAI</h3>
-<p>AI writing help, ATS score estimate and PDF export.</p>
-<p><code>Next.js · MongoDB · Groq</code></p>
-<p><a href="https://github.com/vivekchanne06-web/resume-builder">Code</a> · <a href="https://resume-builder-swart-phi.vercel.app">Live ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🛍️ Snitch</h3>
-<p>Fashion marketplace with seller flows and Razorpay payments.</p>
-<p><code>React · Express · Redis</code></p>
-<p><a href="https://github.com/vivekchanne06-web/Snitch">Code</a> · <a href="https://snitch-theta.vercel.app">Live ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>⚔️ AI Battle Arena</h3>
-<p>Mistral vs Cohere, with Gemini as the judge.</p>
-<p><code>LangGraph · TypeScript</code></p>
-<p><a href="https://github.com/vivekchanne06-web/AI-Battle-Arena">Code</a> · <a href="https://ai-battle-arena-teal.vercel.app">Live ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🔎 Perplexity Clone</h3>
-<p>AI search with real-time web results.</p>
-<p><code>LangChain · Tavily · Socket.IO</code></p>
-<p><a href="https://github.com/vivekchanne06-web/Perplexity">Code</a> · <a href="https://perplexity-rf72.onrender.com">Live ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🐾 myPet</h3>
-<p>Preference-based pet matching with an MCP server.</p>
-<p><code>React · MCP · Groq</code></p>
-<p><a href="https://github.com/vivekchanne06-web/MyPet">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>💸 Expense Tracker</h3>
-<p>Categories, filters and JWT auth.</p>
-<p><code>Express · Prisma · MySQL</code></p>
-<p><a href="https://github.com/vivekchanne06-web/ExpenseTracker">Code</a> · <a href="https://expense-tracker-two-phi-96.vercel.app/">Live ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🏋️ GymTracker</h3>
-<p>Installable workout journal with progress analytics.</p>
-<p><code>React · Express · MongoDB</code></p>
-<p><a href="https://github.com/vivekchanne06-web/GymTracker">Code</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>☸️ K8s Autoscaling</h3>
-<p>Learning project: Express API with horizontal pod autoscaling.</p>
-<p><code>Docker · Kubernetes</code></p>
-<p><a href="https://github.com/vivekchanne06-web/Kubernetes">Code</a></p>
-</td>
-</tr>
-</table>
+<div align="center">
 
-## 🛠️ Tech Stack
+<a href="https://github.com/vivekchanne06-web/resume-builder"><img src="./card-resume.svg" width="49%" alt="ResumeAI: AI writing help, ATS score estimate and PDF export"/></a>
+<a href="https://github.com/vivekchanne06-web/Snitch"><img src="./card-snitch.svg" width="49%" alt="Snitch: Fashion marketplace with seller flows and Razorpay"/></a>
 
-**Languages**<br/>
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+<a href="https://github.com/vivekchanne06-web/AI-Battle-Arena"><img src="./card-arena.svg" width="49%" alt="AI Battle Arena: Mistral vs Cohere, with Gemini as the judge"/></a>
+<a href="https://github.com/vivekchanne06-web/Perplexity"><img src="./card-search.svg" width="49%" alt="Perplexity Clone: AI search with real-time web results"/></a>
 
-**Frontend**<br/>
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-593D88?style=flat-square&logo=redux&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+<a href="https://github.com/vivekchanne06-web/MyPet"><img src="./card-pet.svg" width="49%" alt="myPet: Preference-based pet matching with an MCP server"/></a>
+<a href="https://github.com/vivekchanne06-web/ExpenseTracker"><img src="./card-expense.svg" width="49%" alt="Expense Tracker: Categories, filters and JWT auth"/></a>
 
-**Backend**<br/>
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
+<a href="https://github.com/vivekchanne06-web/GymTracker"><img src="./card-gym.svg" width="49%" alt="GymTracker: Installable workout journal with progress analytics"/></a>
+<a href="https://github.com/vivekchanne06-web/Kubernetes"><img src="./card-k8s.svg" width="49%" alt="K8s Autoscaling: Learning project: Express API with pod autoscaling"/></a>
 
-**AI**<br/>
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+<b>Live demos:</b> <a href="https://www.craftly.work.gd/">Craftly</a> · <a href="https://resume-builder-swart-phi.vercel.app">ResumeAI</a> · <a href="https://snitch-theta.vercel.app">Snitch</a> · <a href="https://ai-battle-arena-teal.vercel.app">Battle Arena</a> · <a href="https://perplexity-rf72.onrender.com">Perplexity</a> · <a href="https://expense-tracker-two-phi-96.vercel.app/">Expense Tracker</a>
 
-**Databases**<br/>
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+</div>
 
-**Cloud & DevOps**<br/>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
+<img src="./h-stack.svg" width="100%" alt="Tech stack"/>
 
-## 💼 Experience
+<img src="./stack.svg" width="100%" alt="languages: JavaScript · TypeScript · Python; frontend: React · Next.js · Redux Toolkit · Tailwind · Vite; backend: Node.js · Express · Socket.IO · RabbitMQ · Zod; ai: LangChain · LangGraph · MCP; data: MongoDB · MySQL · Redis · Prisma; devops: AWS · Docker · Kubernetes · NGINX · GitHub Actions"/>
 
-**Cybersecurity Intern** · Techverse Upskill E-Learning · Jan 2025 – Feb 2025
+<img src="./h-exp.svg" width="100%" alt="Experience"/>
 
-- Ran vulnerability assessments on 10+ systems using Wireshark and Nmap
-- Performed penetration testing on Kali Linux
-- Wrote remediation reports mapped to OWASP severity guidelines
+<img src="./exp.svg" width="100%" alt="Cybersecurity Intern at Techverse Upskill, Jan to Feb 2025"/>
 
-## 📊 GitHub Activity
 
 <div align="center">
 
