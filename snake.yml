@@ -1,0 +1,59 @@
+name: 🐍 Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: 🐍 Generate Snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: vivekchanne06-web
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#a78bfa&color_dots=#161b22,#312e81,#6d28d9,#a78bfa,#22d3ee
+
+      - name: 🛠️ Build "recently shipped" panel
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sudo chown -R "$USER" dist
+          python3 - <<'PY'
+          import json, os, html, urllib.request
+          user = "vivekchanne06-web"
+          req = urllib.request.Request(f"https://api.github.com/users/{user}/repos?sort=pushed&per_page=20",
+              headers={"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"]})
+          repos = [r for r in json.load(urllib.request.urlopen(req)) if not r["fork"] and r["name"] != user][:5]
+          colors = ["#a78bfa", "#22d3ee", "#3fb950", "#f0b72f", "#f472b6"]
+          rows = ""
+          for i, (r, c) in enumerate(zip(repos, colors)):
+              y = 42 + i * 36
+              rows += (f'<g class="f" style="animation-delay:{i*0.3}s">'
+                       f'<text x="28" y="{y}" fill="#8b949e">{r["pushed_at"][:10]}</text>'
+                       f'<text x="170" y="{y}" fill="#3fb950">pushed</text>'
+                       f'<text x="260" y="{y}" fill="{c}" font-weight="700">{html.escape(r["name"])}</text>'
+                       f'<text x="972" y="{y}" fill="#c9d1d9" text-anchor="end">{html.escape(r["language"] or "")}</text></g>')
+          h = len(repos) * 36 + 30
+          svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {h}" font-size="16" font-family="ui-monospace,Menlo,Consolas,monospace">'
+                 '<style>.f{animation:in .6s ease-out both}@keyframes in{from{opacity:0;transform:translateX(-12px)}to{opacity:1;transform:none}}</style>'
+                 f'<rect x="1" y="1" width="998" height="{h-2}" rx="14" fill="#0d1117" stroke="#30363d"/>{rows}</svg>')
+          open("dist/recent.svg", "w").write(svg)
+          PY
+
+      - name: 🚀 Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
